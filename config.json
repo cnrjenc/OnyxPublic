@@ -1,0 +1,20 @@
+﻿{
+    "accounts":  [
+                     {
+                         "name":  "Player"
+                     }
+                 ],
+    "active":  "Player",
+    "version":  "1.21.4",
+    "ramGb":  8,
+    "javaPath":  "C:\\Onyx\\game\\runtime\\jdk21\\bin\\javaw.exe",
+    "width":  854,
+    "height":  480,
+    "closeAfterLaunch":  true,
+    "language":  "en",
+    "lastPlayed":  "2026-12-11T16:25:53",
+    "showSnapshots":  false,
+    "threads":  10,
+    "verify":  true,
+    "gameDir":  "C:\\Onyx\\Launcher\\game"
+}
