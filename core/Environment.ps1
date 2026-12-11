@@ -24,7 +24,7 @@ function Get-OnyxJavaCandidates {
     }
     $cmd = Get-Command javaw.exe -ErrorAction SilentlyContinue
     if ($cmd -and $cmd.Source -and -not $list.Contains($cmd.Source)) { $list.Add($cmd.Source) }
-    return , $list
+    return $list.ToArray()
 }
 
 function Get-OnyxJavaMajor {

@@ -178,7 +178,8 @@ function Start-OnyxGame {
     $all += @($jvm)
     $all += [string]$v.mainClass
     $all += @($game)
-    $all += @('--width', [string]$Config.width, '--height', [string]$Config.height)
+    if (@($game) -notcontains '--width') { $all += @('--width', [string]$Config.width) }
+    if (@($game) -notcontains '--height') { $all += @('--height', [string]$Config.height) }
 
     $final = @()
     foreach ($a in $all) {
@@ -186,7 +187,7 @@ function Start-OnyxGame {
         foreach ($k in $map.Keys) { $s = $s.Replace('${' + $k + '}', [string]$map[$k]) }
         if ($s -match '[\s"]') { $final += ('"' + ($s -replace '"', '\"') + '"') } else { $final += $s }
     }
-    $argLine = [string]::Join(' ', $final)
+    $argLine = [string]::Join(' ', [string[]]$final)
 
     $cmdFile = Join-Path $runDir 'last-launch.txt'
     Set-Content -LiteralPath $cmdFile -Value ('"' + $JavaPath + '" ' + $argLine) -Encoding UTF8
