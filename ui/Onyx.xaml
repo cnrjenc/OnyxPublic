@@ -262,6 +262,7 @@
             <Button x:Name="PlayBtn" Style="{StaticResource Primary}" Content="ИГРАТЬ" Width="222" Height="46" Margin="0,26,0,0"/>
             <TextBlock x:Name="StatusText" Text="Готов к запуску" FontSize="11" Foreground="{StaticResource Dim}"
                        HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" Margin="0,14,0,0" Width="300"/>
+            <TextBlock x:Name="HintText" Text="" FontSize="10" Foreground="#5A5A5E" HorizontalAlignment="Center" Margin="0,8,0,0"/>
           </StackPanel>
         </Grid>
 
@@ -285,6 +286,10 @@
               </StackPanel>
               <TextBlock Text="ИГРОВАЯ ПАПКА" Style="{StaticResource FieldLabel}" Margin="2,18,0,6"/>
               <TextBox x:Name="GameDirBox" Style="{StaticResource Input}" IsReadOnly="True" Foreground="{StaticResource Dim}"/>
+              <TextBlock Text="АВТОЗАПУСК ИГРЫ" Style="{StaticResource FieldLabel}" Margin="2,18,0,6"/>
+              <ComboBox x:Name="AutoBox" Style="{StaticResource DarkCombo}"/>
+              <TextBlock Text="ПОСЛЕ ЗАПУСКА ИГРЫ" Style="{StaticResource FieldLabel}" Margin="2,18,0,6"/>
+              <ComboBox x:Name="AfterBox" Style="{StaticResource DarkCombo}"/>
               <Button x:Name="SaveBtn" Style="{StaticResource Primary}" Content="Сохранить" Width="160" HorizontalAlignment="Left" Margin="0,26,0,0"/>
               <TextBlock x:Name="SettingsStatus" Text="" FontSize="11" Foreground="{StaticResource Dim}" Margin="2,12,0,0" TextWrapping="Wrap"/>
             </StackPanel>

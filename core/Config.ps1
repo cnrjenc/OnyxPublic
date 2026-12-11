@@ -13,6 +13,9 @@ function Get-OnyxConfig {
         minecraftDir      = (Join-Path $env:APPDATA '.minecraft')
         microsoftClientId = ''
         accountType       = 'offline'
+        autoLaunch        = $true
+        autoLaunchDelay   = 2
+        afterLaunch       = 'minimize'
     }
     $path = Join-Path $Root 'config.json'
     if (Test-Path -LiteralPath $path) {
